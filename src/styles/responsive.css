@@ -1,0 +1,297 @@
+/* ==========================================================================
+   Responsive Design — mobile-first refinements
+   ========================================================================== */
+
+/* Desktop navigation sits on a single row */
+@media (min-width: 992px) {
+  .site-navbar .navbar-collapse {
+    order: 2;
+    flex-basis: auto;
+  }
+
+  .site-navbar .navbar-actions {
+    order: 3;
+    margin-left: 18px;
+  }
+
+  .navbar-nav {
+    padding-top: 0;
+    align-items: center;
+    gap: 0;
+  }
+
+  .nav-link {
+    font-size: 0.68rem;
+    padding: 8px 11px !important;
+  }
+
+  .nav-link.km-text {
+    font-size: 0.84rem;
+  }
+}
+
+/* Tablet and smaller */
+@media (max-width: 991.98px) {
+  .site-navbar .navbar-collapse {
+    margin-top: 12px;
+    padding: 8px 16px 16px;
+    background: rgba(255, 249, 241, 0.98);
+    border: 1px solid rgba(196, 154, 84, 0.35);
+    box-shadow: var(--shadow-soft);
+  }
+
+  .navbar-nav {
+    text-align: center;
+  }
+
+  .nav-link {
+    padding: 10px 12px !important;
+  }
+
+  .nav-link::after {
+    left: 42%;
+    right: 42%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .section {
+    padding: 78px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 38px;
+  }
+
+  .floral-corner {
+    width: 76px;
+    opacity: 0.55;
+  }
+
+  .floral-corner--tl,
+  .floral-corner--tr {
+    top: 8px;
+  }
+
+  .floral-corner--bl,
+  .floral-corner--br {
+    bottom: 8px;
+  }
+
+  /* Envelope */
+  .envelope-overlay {
+    padding: 18px;
+  }
+
+  .envelope-stage {
+    width: min(92vw, 420px);
+  }
+
+  .envelope-prompt {
+    font-size: 0.62rem;
+    letter-spacing: 0.2em;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 92svh;
+    padding: 88px 20px 34px;
+  }
+
+  .hero__scroll {
+    margin-top: 30px;
+  }
+
+  /* Invitation */
+  .invitation-editorial-names__line {
+    letter-spacing: 0.2em;
+    padding-left: 0.2em;
+  }
+
+  .invitation-collage {
+    max-width: 100%;
+    padding: 8px 0 10px;
+  }
+
+  .invitation-collage__item--left {
+    margin-top: 24px;
+    margin-right: -10px;
+  }
+
+  .invitation-collage__item--right {
+    margin-left: -10px;
+    border-width: 4px;
+  }
+
+  /* Countdown */
+  .countdown-editorial-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    max-width: 100%;
+  }
+
+  .countdown-editorial-unit__value {
+    font-size: clamp(1.75rem, 6.5vw, 2.3rem);
+  }
+
+  .countdown-editorial-unit__label {
+    font-size: 0.56rem;
+    letter-spacing: 0.16em;
+    padding-left: 0.16em;
+  }
+
+  /* Timeline / schedule */
+  .schedule-editorial-list {
+    gap: 34px;
+  }
+
+  /* Gallery slider */
+  .gallery-frame {
+    padding: 10px;
+  }
+
+  .gallery-frame__media {
+    aspect-ratio: 4 / 5;
+  }
+
+  .gallery-frame__nav {
+    width: 42px;
+    height: 42px;
+    font-size: 1rem;
+  }
+
+  .gallery-frame__nav--prev {
+    left: 18px;
+  }
+
+  .gallery-frame__nav--next {
+    right: 18px;
+  }
+
+  .gallery-frame__meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin: 14px 2px 0;
+  }
+
+  .gallery-frame__caption {
+    font-size: 1.05rem;
+  }
+
+  /* Venue stacks */
+  .venue-card {
+    grid-template-columns: 1fr;
+  }
+
+  .venue-card__media {
+    min-height: 240px;
+    aspect-ratio: 16 / 10;
+  }
+
+  .venue-card__body {
+    padding: 32px 24px 38px;
+  }
+
+  /* Lightbox controls */
+  .lightbox {
+    padding: 16px 12px;
+  }
+
+  .lightbox__image {
+    max-height: 70vh;
+  }
+
+  .lightbox__nav {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .lightbox__nav--prev {
+    left: 6px;
+  }
+
+  .lightbox__nav--next {
+    right: 6px;
+  }
+
+  .lightbox__close {
+    top: 12px;
+    right: 12px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .lightbox__caption {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 1rem;
+  }
+
+  /* Music button */
+  .music-player {
+    right: 16px;
+    bottom: 16px;
+    width: 50px;
+    height: 50px;
+    font-size: 1rem;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 72px 0 56px;
+  }
+}
+
+@media (max-width: 420px) {
+  .navbar-brand__initials {
+    font-size: 1.75rem;
+  }
+
+  .navbar-brand__date {
+    font-size: 0.52rem;
+  }
+
+  .lang-switch {
+    padding: 6px 10px;
+    font-size: 0.66rem;
+  }
+
+  .envelope__seal {
+    width: 74px;
+    height: 74px;
+  }
+
+  .btn-luxury,
+  .btn-luxury-outline {
+    padding: 13px 26px;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+  }
+
+  .invitation-editorial-names__line {
+    font-size: 1.85rem;
+    letter-spacing: 0.16em;
+    padding-left: 0.16em;
+  }
+
+  .countdown-editorial-unit__value {
+    font-size: 2.2rem;
+  }
+
+  .attendance-option {
+    padding: 10px 12px;
+    gap: 9px;
+  }
+}
+/* Make navbar/menu clickable above overlays and keep collapsed menu tidy */
+.site-navbar {
+  z-index: 1200;
+}
+
+@media (min-width: 992px) {
+  .site-navbar .custom-toggler {
+    display: none !important;
+  }
+}

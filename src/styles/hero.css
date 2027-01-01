@@ -1,0 +1,259 @@
+﻿/* ==========================================================================
+   Wedding Cover / Hero — clean editorial
+   ========================================================================== */
+
+.hero {
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: clamp(96px, 14vw, 140px) 24px clamp(40px, 6vw, 72px);
+  color: #fff;
+  overflow: hidden;
+  background: #2f2520;
+}
+
+.hero__media {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 28%;
+  transform: scale(1.02);
+  animation: heroSlowZoom 18s ease-out forwards;
+}
+
+@keyframes heroSlowZoom {
+  from { transform: scale(1.06); }
+  to { transform: scale(1); }
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(34, 27, 23, 0.18) 0%,
+      rgba(34, 27, 23, 0.10) 38%,
+      rgba(34, 27, 23, 0.38) 68%,
+      rgba(34, 27, 23, 0.62) 100%
+    );
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 860px);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  animation: heroFadeUp 1.1s var(--ease-luxury) both;
+}
+
+@keyframes heroFadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero__eyebrow {
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.88);
+  margin: 0 0 22px;
+  padding-left: 0.38em;
+  text-shadow: 0 2px 10px rgba(20, 14, 11, 0.28);
+}
+
+.hero__eyebrow.km-text {
+  letter-spacing: 0 !important;
+  padding-left: 0;
+  font-size: 0.98rem;
+}
+
+/* Monogram */
+.editorial-monogram {
+  display: inline-flex;
+  align-items: baseline;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.96);
+  line-height: 0.84;
+  user-select: none;
+  text-shadow: 0 10px 36px rgba(20, 14, 11, 0.22);
+}
+
+.editorial-monogram__first {
+  font-size: clamp(4.8rem, 16vw, 8.8rem);
+  letter-spacing: -0.04em;
+  transform: translate(0.08em, -0.03em);
+}
+
+.editorial-monogram__second {
+  font-size: clamp(4.8rem, 16vw, 8.8rem);
+  font-style: italic;
+  letter-spacing: -0.04em;
+  transform: translate(-0.1em, 0.1em);
+}
+
+.hero__monogram {
+  margin: 0 0 28px;
+}
+
+.hero__divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: min(320px, 72vw);
+  margin: 0 0 24px;
+}
+
+.hero__divider-line {
+  flex: 1;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.hero__divider-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+  flex-shrink: 0;
+}
+
+.hero__names {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.18em 0.35em;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 6.2vw, 4rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  color: #fff;
+  text-shadow: 0 6px 24px rgba(20, 14, 11, 0.2);
+}
+
+.hero__name {
+  display: inline-block;
+}
+
+.hero__ampersand {
+  font-family: var(--font-script);
+  font-size: 0.95em;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0 0.05em;
+  line-height: 1;
+}
+
+.hero__date {
+  margin: 18px 0 0;
+  font-family: var(--font-ui);
+  font-size: 0.74rem;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.9);
+  padding-left: 0.28em;
+  text-shadow: 0 2px 10px rgba(20, 14, 11, 0.25);
+}
+
+.hero__scroll {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: clamp(34px, 5vw, 56px);
+  padding: 10px 16px;
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.84);
+  cursor: pointer;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.hero__scroll:hover {
+  opacity: 1;
+  transform: translateY(3px);
+}
+
+.hero__scroll-label {
+  font-family: var(--font-ui);
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  padding-left: 0.28em;
+}
+
+.hero__scroll i {
+  font-size: 1rem;
+  animation: scrollBounce 2.4s ease-in-out infinite;
+}
+
+@keyframes scrollBounce {
+  0%, 100% { transform: translateY(0); opacity: 0.6; }
+  50% { transform: translateY(6px); opacity: 1; }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    min-height: 92svh;
+    align-items: flex-end;
+    padding: 88px 20px 34px;
+  }
+
+  .hero__eyebrow {
+    margin-bottom: 18px;
+    letter-spacing: 0.3em;
+    padding-left: 0.3em;
+  }
+
+  .hero__monogram {
+    margin-bottom: 22px;
+  }
+
+  .hero__divider {
+    width: min(260px, 70vw);
+    margin-bottom: 20px;
+  }
+
+  .hero__names {
+    gap: 0.1em 0.28em;
+  }
+
+  .hero__date {
+    margin-top: 16px;
+    font-size: 0.68rem;
+    letter-spacing: 0.22em;
+    padding-left: 0.22em;
+  }
+
+  .hero__scroll {
+    margin-top: 30px;
+  }
+}
+
+@media (min-width: 1100px) {
+  .hero__content {
+    padding-bottom: 10px;
+  }
+}

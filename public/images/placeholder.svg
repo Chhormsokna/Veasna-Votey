@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Floral wedding keepsake">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF9F1"/>
+      <stop offset="0.55" stop-color="#F8F0E5"/>
+      <stop offset="1" stop-color="#E8D3B5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E8D3B5"/>
+      <stop offset="0.5" stop-color="#C49A54"/>
+      <stop offset="1" stop-color="#A97932"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <rect x="34" y="34" width="732" height="532" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity="0.7"/>
+  <rect x="44" y="44" width="712" height="512" fill="none" stroke="url(#gold)" stroke-width="0.7" opacity="0.5"/>
+  <!-- Botanical sprig -->
+  <g fill="none" stroke="url(#gold)" stroke-width="1.6" stroke-linecap="round" opacity="0.75">
+    <path d="M400 455 C400 370 400 305 400 220"/>
+    <path d="M400 400 C370 385 350 360 345 330 C375 340 392 365 400 400Z"/>
+    <path d="M400 380 C430 365 450 340 455 310 C425 320 408 345 400 380Z"/>
+    <path d="M400 340 C372 325 354 300 350 272 C378 282 394 305 400 340Z"/>
+    <path d="M400 320 C428 305 446 280 450 252 C422 262 406 285 400 320Z"/>
+  </g>
+  <g fill="#FFF9F1" stroke="url(#gold)" stroke-width="1.5" opacity="0.9">
+    <circle cx="400" cy="212" r="26"/>
+    <circle cx="400" cy="212" r="10" fill="url(#gold)" opacity="0.45"/>
+    <circle cx="374" cy="236" r="13"/>
+    <circle cx="426" cy="236" r="13"/>
+  </g>
+  <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="28" font-style="italic" fill="#8C7563" letter-spacing="2">With Love</text>
+</svg>
